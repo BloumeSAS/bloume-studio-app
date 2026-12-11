@@ -7,6 +7,8 @@
 - **Production automatique** : script, voix, visuels, rendu 1080p / 1080×1920, sous-titres mot par mot, musique et effets sonores.
 - **Captures de sites web** : écrans et défilements (PC pour les vidéos, mobile pour les shorts).
 - **YouTube Studio intégré** : playlists, bannière, description, audit des vidéos, statistiques.
+- **BloumeStudio IA** : assistant intégré qui mémorise tes consignes, analyse ta chaîne, rédige un rapport hebdomadaire et des brouillons de réponses aux commentaires.
+- **Agent personnalisable** : profil de style, 2e voix, thèmes visuels, veille de sujets, shorts automatiques, test A/B des titres.
 - **Mises à jour automatiques** : l'application se met à jour toute seule au démarrage.
 
 ## 📥 Installation

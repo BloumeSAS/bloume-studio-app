@@ -8,6 +8,8 @@
 
 [![Release](https://img.shields.io/github/v/release/BloumeSAS/bloume-studio-app?label=release&color=8b5cf6)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-beta-555)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
+[![Linux](https://img.shields.io/badge/Linux-beta-555)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
 [![License](https://img.shields.io/badge/license-proprietary-555)](LICENSE)
 
 [Download](https://github.com/BloumeSAS/bloume-studio-app/releases/latest) · [Website](https://studio.bloume.fr) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Trustpilot](https://fr.trustpilot.com/review/bloume.fr)
@@ -37,13 +39,17 @@ Networks are connected with your own credentials. Bloume Studio is not affiliate
 
 ## Installation
 
-1. Download `Bloume.Studio_X.Y.Z_x64-setup.exe` from [Releases](https://github.com/BloumeSAS/bloume-studio-app/releases/latest).
-2. Run the installer, signed by **BLOUME SAS**.
+| System | File | Status |
+|---|---|---|
+| Windows 10/11 (64-bit) | `.exe` | **Recommended**, signed by **BLOUME SAS** |
+| Linux (x86_64) | `.AppImage`, `.deb`, `.rpm` | Beta |
+| macOS (Apple Silicon) | `.dmg` | Beta, not signed by Apple: macOS may block it |
+
+1. Download the file for your system from [Releases](https://github.com/BloumeSAS/bloume-studio-app/releases/latest).
+2. Install the app.
 3. On first launch, copy your machine ID (HWID) and import your `.lic` licence.
 
-**Requirements** : Windows 10/11 (64-bit), [Node.js](https://nodejs.org) 20+, FFmpeg, Python 3 + numpy, Chrome or Edge.
-
-**Linux / macOS** : builds in preparation, not released yet.
+**Requirements** : [Node.js](https://nodejs.org) 20+, FFmpeg, Python 3 + numpy, Chrome or Edge.
 
 ## Updates
 

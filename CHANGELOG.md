@@ -7,7 +7,7 @@
 - New: the AI can create and configure projects, answers comments using the video, keeps its memory across computers, and can be asked from the calendar.
 - New: refresh buttons, voice quota, start with your computer, bug report button, cloud videos in the media library.
 - Fixes: YouTube disconnect, GIF export from a video, licence and update checks every 5 minutes.
-- macOS: build coming later.
+- macOS (beta) build available.
 
 ## [1.5.3](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.5.3) - 2026-12-14
 - New: ElevenLabs voice-over included in some offers, with a monthly character quota (Eleven v4 Turbo).

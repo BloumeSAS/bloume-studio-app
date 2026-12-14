@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.1](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.6.1) - 2026-12-14
+- Faster video exports, and transitions that look in the export as they do in the preview.
+- Media library: download files, select several and drag and drop them into folders.
+- Export progress is now visible in the video editor and the AI montage pages.
+- Fixes in the video editor.
+
 ## [1.6.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.6.0) - 2026-12-14
 - New: connect several YouTube channels (limit depends on your offer).
 - New: videos are no longer published or given a banner automatically; use the publish button, or turn automatic publishing on per project.

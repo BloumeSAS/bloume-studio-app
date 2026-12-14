@@ -1,5 +1,13 @@
-# Dépôt public de distribution : seul le README est versionné.
-# Le code source, les clés de licence, les données et les builds restent sur le PC (jamais poussés).
+# Dépôt public de distribution : tout est ignoré, sauf la documentation listée ici.
 /*
 !/.gitignore
 !/README.md
+!/README.fr.md
+!/CHANGELOG.md
+!/LICENSE
+!/SECURITY.md
+!/SUPPORT.md
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
+!/.github/
+!/assets/

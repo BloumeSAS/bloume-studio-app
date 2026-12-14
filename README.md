@@ -1,29 +1,64 @@
-# 🎬 Bloume Studio
+<div align="center">
 
-**Bloume Studio** est l'application de bureau (Windows) qui écrit, produit et publie des vidéos et shorts YouTube à partir d'une idée : script par IA, voix off, motion design, sous-titres, miniatures, planification et publication.
+<img src="assets/logo.png" alt="Bloume Studio" width="96">
 
-## ✨ Fonctionnalités
-- **Projets par chaîne** : ton, public, formats (vidéos longues / shorts), calendrier de publication.
-- **Production automatique** : script, voix, visuels, rendu 1080p / 1080×1920, sous-titres mot par mot, musique et effets sonores.
-- **Captures de sites web** : écrans et défilements (PC pour les vidéos, mobile pour les shorts).
-- **YouTube Studio intégré** : playlists, bannière, description, audit des vidéos, statistiques.
-- **BloumeStudio IA** : assistant intégré qui mémorise tes consignes, analyse ta chaîne, rédige un rapport hebdomadaire et des brouillons de réponses aux commentaires.
-- **Agent personnalisable** : profil de style, 2e voix, thèmes visuels, veille de sujets, shorts automatiques, test A/B des titres.
-- **Mises à jour automatiques** : l'application se met à jour toute seule au démarrage.
+# Bloume Studio
 
-## 📥 Installation
-1. Télécharge le dernier `Bloume Studio_X.Y.Z_x64-setup.exe` dans les [**Releases**](../../releases/latest).
-2. Lance l'installeur (signé **BLOUME SAS**).
-3. Au premier lancement, l'écran de connexion affiche l'identifiant de ta machine (**HWID**) : envoie-le pour recevoir ton fichier de licence `.lic`, puis importe-le.
+**The desktop app that writes, edits and publishes your YouTube videos and Shorts.**
 
-**Prérequis** : Windows 10/11 64 bits, [Node.js](https://nodejs.org) 20 ou plus, FFmpeg.
+[![Release](https://img.shields.io/github/v/release/BloumeSAS/bloume-studio-app?label=release&color=8b5cf6)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](https://github.com/BloumeSAS/bloume-studio-app/releases/latest)
+[![License](https://img.shields.io/badge/license-proprietary-555)](LICENSE)
 
-## 🔄 Mises à jour
-L'application vérifie automatiquement les nouvelles versions à chaque démarrage, les télécharge, vérifie leur signature et se relance. Ta licence et tes données sont conservées.
+[Download](https://github.com/BloumeSAS/bloume-studio-app/releases/latest) · [Website](https://studio.bloume.fr) · [Changelog](CHANGELOG.md) · [Support](SUPPORT.md) · [Trustpilot](https://fr.trustpilot.com/review/bloume.fr)
+
+🇬🇧 English · [🇫🇷 Français](README.fr.md)
+
+</div>
+
+---
+
+## What it does
+
+Bloume Studio is an AI-assisted video creation app for creators, faceless channels, agencies and businesses. You start with an idea; it prepares the script, voice-over, editing, subtitles, thumbnail and publishing. You stay in control of every step.
+
+## Features
+
+| Area | What you get |
+|---|---|
+| Production | AI scripts, voice-over, motion design, 1080p videos and 1080×1920 Shorts |
+| Editing | Editor with transitions, text effects, animated subtitles, music and sound effects |
+| Thumbnails | Thumbnail and banner templates |
+| Publishing | YouTube with title, thumbnail, playlist and scheduling; calendar |
+| Other networks | Shorts as Instagram Reels and TikTok drafts; announcements to Telegram, Discord, Bluesky, Mastodon, Facebook; webhooks |
+| Assistant | BloumeStudio AI: channel analysis, weekly report, reply drafts |
+
+Networks are connected with your own credentials. Bloume Studio is not affiliated with any of these platforms.
+
+## Installation
+
+1. Download `Bloume.Studio_X.Y.Z_x64-setup.exe` from [Releases](https://github.com/BloumeSAS/bloume-studio-app/releases/latest).
+2. Run the installer, signed by **BLOUME SAS**.
+3. On first launch, copy your machine ID (HWID) and import your `.lic` licence.
+
+**Requirements** : Windows 10/11 (64-bit), [Node.js](https://nodejs.org) 20+, FFmpeg, Python 3 + numpy, Chrome or Edge.
+
+**Linux / macOS** : builds in preparation, not released yet.
+
+## Updates
+
+The app checks for new versions at startup, verifies their signature and restarts. Your licence and data are kept.
+
+## FAQ
+
+**Is it open source?** No. This repository distributes releases and tracks requests.
+
+**Are my projects uploaded to a server?** They are stored on your computer; only the required information is sent to the services you configure.
+
+All answers : [https://studio.bloume.fr/faq](https://studio.bloume.fr/faq)
 
 ---
 
 <div align="center">
-  <strong>Bloume SAS</strong>
-  <p>© 2026 Bloume SAS. Tous droits réservés.</p>
+<strong><a href="https://bloume.fr">Bloume SAS</a></strong> · © 2026
 </div>

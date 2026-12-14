@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.7.0) - 2026-12-15
+- New: remove silences in one click, batch shorts from a long video, dubbing into another language, music that ducks under voices and cuts on the beat.
+- New: karaoke and word-by-word subtitles, vertical reframing that follows the person, save your edits to the cloud.
+- New: export queue, edit templates, brand kit per channel, system notifications, accent colour, menu order and keyboard shortcuts.
+- New: cloud files shared by all the machines of a licence; only the main machine can delete them.
+- New: bug reports with type, area and urgency.
+- Fixes: the report window no longer opens inside the sidebar; cloud copies can be moved into folders.
+
 ## [1.6.1](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.6.1) - 2026-12-14
 - Faster video exports, and transitions that look in the export as they do in the preview.
 - Media library: download files, select several and drag and drop them into folders.

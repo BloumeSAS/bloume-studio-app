@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.3](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.5.3) - 2026-12-14
+- New: ElevenLabs voice-over included in some offers, with a monthly character quota (Eleven v4 Turbo).
+- New: choose the licence holder name shown in the app.
+- Examples: banners open full size with a back button.
+
 ## [1.5.2](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.5.2) - 2026-12-14
 - The app returns to the sign-in screen right after a licence is revoked or disconnected.
 - Disconnecting works even if the licence file is already gone.

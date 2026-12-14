@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.6.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.6.0) - 2026-12-14
+- New: connect several YouTube channels (limit depends on your offer).
+- New: videos are no longer published or given a banner automatically; use the publish button, or turn automatic publishing on per project.
+- New: HighLight gaming montage with automatic cutting of key moments, gaming themes and more templates.
+- New: the AI can create and configure projects, answers comments using the video, keeps its memory across computers, and can be asked from the calendar.
+- New: refresh buttons, voice quota, start with your computer, bug report button, cloud videos in the media library.
+- Fixes: YouTube disconnect, GIF export from a video, licence and update checks every 5 minutes.
+- macOS: build coming later.
+
 ## [1.5.3](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.5.3) - 2026-12-14
 - New: ElevenLabs voice-over included in some offers, with a monthly character quota (Eleven v4 Turbo).
 - New: choose the licence holder name shown in the app.

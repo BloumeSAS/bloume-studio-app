@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.8.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.8.0) - 2026-12-16
+- New: your quotas in the account page (this machine and your licence), with a clear message when a limit is reached, and a 30-day usage chart.
+- New: what's new inside the app, with a badge after each update.
+- New: Linux and macOS builds now include Node.js, nothing to install; the start-up error screen has a button to copy a diagnostic for support.
+- Video editor: more reliable selection, undo and drag; settings apply to every selected item; Q / W trim to the playhead, Alt + arrows move, Ctrl + wheel zooms the timeline.
+- Video editor: thumbnails on clips, trim handles at both ends, a visible Undo button naming the last action, an autosave indicator, a beginner mode that hides advanced settings, and a resume button for exports interrupted by a crash.
+- New: collapsible sidebar (icons only), downloads tracking with a folder of your choice (Settings > Personalisation), Ctrl + K command palette, editable editor shortcuts, a 3-step first-launch guide.
+- Accessibility: text size, high contrast, reduced motion and visible keyboard focus.
+
 ## [1.7.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.7.0) - 2026-12-15
 - New: remove silences in one click, batch shorts from a long video, dubbing into another language, music that ducks under voices and cuts on the beat.
 - New: karaoke and word-by-word subtitles, vertical reframing that follows the person, save your edits to the cloud.

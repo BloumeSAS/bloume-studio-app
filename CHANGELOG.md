@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.9.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.9.0) - 2026-12-16
+- Fixes: untranslated labels in the bug report window and in the editor's smart tools; dark drop-down lists on Linux; collapsed sidebar header.
+- Linux: updates now install for .deb and .rpm packages as well as the AppImage, and the app restarts on the new version.
+- Media library: it is now your licence's cloud, files added on another machine appear in the list and can be fetched in one click; catalogue music goes into its own folder.
+- Downloads: progress shows in the running-tasks card, with the history one click away.
+- Video editor: the settings panel no longer resizes the preview when you select something, and the timeline follows the playhead and the selection.
+- AI: server errors are now readable (no more raw HTML pages), and the app retries by itself when the included AI is briefly unavailable.
+- Projects: a "Generate a video" button (video or short) that needs no calendar; the free AI models are flagged as possibly slow; free licences get 10 themes and effects, always listed first.
+- Window: a title bar drawn in the style of each system (Windows, macOS, Linux).
+- Video editor: version history of each edit, copy and paste settings between items, volume shortcuts, previous/next item from the keyboard.
+- Media library: search and favourites.
+- Accessibility: colour-blind mode; screen readers hear the selection and autosave status.
+- My creations (Examples): describe a theme, a banner or a thumbnail and the AI designs it. Stored in the licence's cloud (use or delete only, no download), limited per plan. Custom themes can be picked for any project.
+- Projects: import your brand kit (logo, watermark, intro tagline, outro call to action and links, accent colour) in one click; the kit has new fields in Settings > Personalisation. Fixed: the brand kit was not being saved.
+- My creations: optionally apply your brand kit colour and logo; preview a custom theme on real scenes.
+- Settings: listen to the free voices with a sample sentence before saving; hide pages from the sidebar.
+- Scene list: Alt + arrows move a scene, Alt + Home / End jump to the first or last.
+- Notification when a large download finishes.
+- Updated dependencies.
+
 ## [1.8.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.8.0) - 2026-12-16
 - New: your quotas in the account page (this machine and your licence), with a clear message when a limit is reached, and a 30-day usage chart.
 - New: what's new inside the app, with a badge after each update.

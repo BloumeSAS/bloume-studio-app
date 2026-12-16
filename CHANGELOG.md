@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.2](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.9.2) - 2026-12-16
+- YouTube: nothing is uploaded without your approval; the "publish without asking" option is gone and a confirmation shows the channel, visibility, date, playlist and first comment.
+- Windows: Node.js is now included, nothing to install.
+- Calendar: publish one ready video, or all of them, after a single review list.
+- Installer published by BLOUME SAS; a Microsoft Store build with WebView2 included.
+
 ## [1.9.0](https://github.com/BloumeSAS/bloume-studio-app/releases/tag/v1.9.0) - 2026-12-16
 - Fixes: untranslated labels in the bug report window and in the editor's smart tools; dark drop-down lists on Linux; collapsed sidebar header.
 - Linux: updates now install for .deb and .rpm packages as well as the AppImage, and the app restarts on the new version.
